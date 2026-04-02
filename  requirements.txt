@@ -1,0 +1,13 @@
+# ASR 依赖
+sherpa-onnx==1.10.0
+numpy>=1.21.0
+soundfile>=0.12.0
+
+# 实时音频输入
+pyaudio>=0.2.11
+
+# 音频处理
+librosa>=0.10.0
+
+# 工具
+tqdm>=4.65.0
